@@ -7,7 +7,7 @@ from rclpy.node import Node
 from rclpy.action import ActionServer, GoalResponse, CancelResponse
 
 # Импортируем наш Action из пакета my_action_interface
-from my_action_interface.action import SummCalculate
+from my_interfaces.action import SummCalculate
 
 class SummCalculateActionServer(Node):
     """
