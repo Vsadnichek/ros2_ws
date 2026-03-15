@@ -1,0 +1,32 @@
+[0.628s] Invoking command in '/home/vsadnik/ros2_ws/src/experiments': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vsadnik/ros2_ws/build/experiments/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vsadnik/ros2_ws/install/experiments/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/experiments build --build-base /home/vsadnik/ros2_ws/build/experiments/build install --record /home/vsadnik/ros2_ws/build/experiments/install.log --single-version-externally-managed install_data
+[0.783s] running egg_info
+[0.784s] creating ../../build/experiments/experiments.egg-info
+[0.794s] writing ../../build/experiments/experiments.egg-info/PKG-INFO
+[0.794s] writing dependency_links to ../../build/experiments/experiments.egg-info/dependency_links.txt
+[0.794s] writing requirements to ../../build/experiments/experiments.egg-info/requires.txt
+[0.795s] writing top-level names to ../../build/experiments/experiments.egg-info/top_level.txt
+[0.795s] writing manifest file '../../build/experiments/experiments.egg-info/SOURCES.txt'
+[0.814s] reading manifest file '../../build/experiments/experiments.egg-info/SOURCES.txt'
+[0.815s] writing manifest file '../../build/experiments/experiments.egg-info/SOURCES.txt'
+[0.815s] running build
+[0.815s] running build_py
+[0.815s] creating /home/vsadnik/ros2_ws/build/experiments/build
+[0.815s] creating /home/vsadnik/ros2_ws/build/experiments/build/lib
+[0.816s] creating /home/vsadnik/ros2_ws/build/experiments/build/lib/experiments
+[0.816s] copying experiments/__init__.py -> /home/vsadnik/ros2_ws/build/experiments/build/lib/experiments
+[0.816s] running install
+[0.820s] running install_lib
+[0.830s] creating /home/vsadnik/ros2_ws/install/experiments/lib/python3.12/site-packages/experiments
+[0.830s] copying /home/vsadnik/ros2_ws/build/experiments/build/lib/experiments/__init__.py -> /home/vsadnik/ros2_ws/install/experiments/lib/python3.12/site-packages/experiments
+[0.830s] byte-compiling /home/vsadnik/ros2_ws/install/experiments/lib/python3.12/site-packages/experiments/__init__.py to __init__.cpython-312.pyc
+[0.831s] running install_data
+[0.831s] creating /home/vsadnik/ros2_ws/install/experiments/share/ament_index
+[0.831s] creating /home/vsadnik/ros2_ws/install/experiments/share/ament_index/resource_index
+[0.832s] creating /home/vsadnik/ros2_ws/install/experiments/share/ament_index/resource_index/packages
+[0.832s] copying resource/experiments -> /home/vsadnik/ros2_ws/install/experiments/share/ament_index/resource_index/packages
+[0.832s] copying package.xml -> /home/vsadnik/ros2_ws/install/experiments/share/experiments
+[0.832s] running install_egg_info
+[0.843s] Copying ../../build/experiments/experiments.egg-info to /home/vsadnik/ros2_ws/install/experiments/lib/python3.12/site-packages/experiments-0.0.0-py3.12.egg-info
+[0.844s] running install_scripts
+[0.922s] writing list of installed files to '/home/vsadnik/ros2_ws/build/experiments/install.log'
+[0.939s] Invoked command in '/home/vsadnik/ros2_ws/src/experiments' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vsadnik/ros2_ws/build/experiments/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vsadnik/ros2_ws/install/experiments/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/experiments build --build-base /home/vsadnik/ros2_ws/build/experiments/build install --record /home/vsadnik/ros2_ws/build/experiments/install.log --single-version-externally-managed install_data
