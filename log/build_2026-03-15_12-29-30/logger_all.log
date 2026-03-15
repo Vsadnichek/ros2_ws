@@ -1,0 +1,358 @@
+[0.197s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.197s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x71fd13983230>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x71fd13ab3d10>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x71fd13ab3d10>>, mixin_verb=('build',))
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.250s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/vsadnik/ros2_ws'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.276s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/listener) by extensions ['ignore', 'ignore_ament_install']
+[0.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/listener) by extension 'ignore'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/listener) by extension 'ignore_ament_install'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/listener) by extensions ['colcon_pkg']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/listener) by extension 'colcon_pkg'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/listener) by extensions ['colcon_meta']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/listener) by extension 'colcon_meta'
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/listener) by extensions ['ros']
+[0.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/listener) by extension 'ros'
+[0.280s] DEBUG:colcon.colcon_core.package_identification:Package 'src/listener' with type 'ros.ament_python' and name 'listener'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_calculate_action) by extensions ['ignore', 'ignore_ament_install']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_calculate_action) by extension 'ignore'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_calculate_action) by extension 'ignore_ament_install'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_calculate_action) by extensions ['colcon_pkg']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_calculate_action) by extension 'colcon_pkg'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_calculate_action) by extensions ['colcon_meta']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_calculate_action) by extension 'colcon_meta'
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_calculate_action) by extensions ['ros']
+[0.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_calculate_action) by extension 'ros'
+[0.281s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_calculate_action' with type 'ros.ament_python' and name 'my_calculate_action'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces) by extension 'ignore'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces) by extension 'ignore_ament_install'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces) by extensions ['colcon_pkg']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces) by extension 'colcon_pkg'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces) by extensions ['colcon_meta']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces) by extension 'colcon_meta'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces) by extensions ['ros']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_interfaces) by extension 'ros'
+[0.281s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_interfaces' with type 'ros.ament_cmake' and name 'my_interfaces'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_client) by extensions ['ignore', 'ignore_ament_install']
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_client) by extension 'ignore'
+[0.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_client) by extension 'ignore_ament_install'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_client) by extensions ['colcon_pkg']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_client) by extension 'colcon_pkg'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_client) by extensions ['colcon_meta']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_client) by extension 'colcon_meta'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_client) by extensions ['ros']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_client) by extension 'ros'
+[0.282s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_service_client' with type 'ros.ament_python' and name 'my_service_client'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_server) by extensions ['ignore', 'ignore_ament_install']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_server) by extension 'ignore'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_server) by extension 'ignore_ament_install'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_server) by extensions ['colcon_pkg']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_server) by extension 'colcon_pkg'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_server) by extensions ['colcon_meta']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_server) by extension 'colcon_meta'
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_server) by extensions ['ros']
+[0.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_service_server) by extension 'ros'
+[0.283s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_service_server' with type 'ros.ament_python' and name 'my_service_server'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_turtle_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_turtle_controller) by extension 'ignore'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_turtle_controller) by extension 'ignore_ament_install'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_turtle_controller) by extensions ['colcon_pkg']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_turtle_controller) by extension 'colcon_pkg'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_turtle_controller) by extensions ['colcon_meta']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_turtle_controller) by extension 'colcon_meta'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_turtle_controller) by extensions ['ros']
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_turtle_controller) by extension 'ros'
+[0.283s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_turtle_controller' with type 'ros.ament_python' and name 'my_turtle_controller'
+[0.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/talker) by extensions ['ignore', 'ignore_ament_install']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/talker) by extension 'ignore'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/talker) by extension 'ignore_ament_install'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/talker) by extensions ['colcon_pkg']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/talker) by extension 'colcon_pkg'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/talker) by extensions ['colcon_meta']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/talker) by extension 'colcon_meta'
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/talker) by extensions ['ros']
+[0.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/talker) by extension 'ros'
+[0.284s] DEBUG:colcon.colcon_core.package_identification:Package 'src/talker' with type 'ros.ament_python' and name 'talker'
+[0.284s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.284s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.284s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.284s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.284s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.308s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.308s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.314s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 7 installed packages in /home/vsadnik/ros2_ws/install
+[0.316s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 374 installed packages in /opt/ros/jazzy
+[0.317s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'listener' build argument 'cmake_args' from command line to 'None'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'listener' build argument 'cmake_target' from command line to 'None'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'listener' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'listener' build argument 'cmake_clean_cache' from command line to 'False'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'listener' build argument 'cmake_clean_first' from command line to 'False'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'listener' build argument 'cmake_force_configure' from command line to 'False'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'listener' build argument 'ament_cmake_args' from command line to 'None'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'listener' build argument 'catkin_cmake_args' from command line to 'None'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'listener' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.351s] DEBUG:colcon.colcon_core.verb:Building package 'listener' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/vsadnik/ros2_ws/build/listener', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/vsadnik/ros2_ws/install/listener', 'merge_install': False, 'path': '/home/vsadnik/ros2_ws/src/listener', 'symlink_install': False, 'test_result_base': None}
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'my_calculate_action' build argument 'cmake_args' from command line to 'None'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'my_calculate_action' build argument 'cmake_target' from command line to 'None'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'my_calculate_action' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'my_calculate_action' build argument 'cmake_clean_cache' from command line to 'False'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'my_calculate_action' build argument 'cmake_clean_first' from command line to 'False'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'my_calculate_action' build argument 'cmake_force_configure' from command line to 'False'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'my_calculate_action' build argument 'ament_cmake_args' from command line to 'None'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'my_calculate_action' build argument 'catkin_cmake_args' from command line to 'None'
+[0.351s] Level 5:colcon.colcon_core.verb:set package 'my_calculate_action' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.351s] DEBUG:colcon.colcon_core.verb:Building package 'my_calculate_action' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/vsadnik/ros2_ws/build/my_calculate_action', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/vsadnik/ros2_ws/install/my_calculate_action', 'merge_install': False, 'path': '/home/vsadnik/ros2_ws/src/my_calculate_action', 'symlink_install': False, 'test_result_base': None}
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.352s] DEBUG:colcon.colcon_core.verb:Building package 'my_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/vsadnik/ros2_ws/build/my_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/vsadnik/ros2_ws/install/my_interfaces', 'merge_install': False, 'path': '/home/vsadnik/ros2_ws/src/my_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_turtle_controller' build argument 'cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_turtle_controller' build argument 'cmake_target' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_turtle_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_turtle_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_turtle_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_turtle_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_turtle_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_turtle_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_turtle_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.352s] DEBUG:colcon.colcon_core.verb:Building package 'my_turtle_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/vsadnik/ros2_ws/build/my_turtle_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/vsadnik/ros2_ws/install/my_turtle_controller', 'merge_install': False, 'path': '/home/vsadnik/ros2_ws/src/my_turtle_controller', 'symlink_install': False, 'test_result_base': None}
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'talker' build argument 'cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'talker' build argument 'cmake_target' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'talker' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'talker' build argument 'cmake_clean_cache' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'talker' build argument 'cmake_clean_first' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'talker' build argument 'cmake_force_configure' from command line to 'False'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'talker' build argument 'ament_cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'talker' build argument 'catkin_cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'talker' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.352s] DEBUG:colcon.colcon_core.verb:Building package 'talker' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/vsadnik/ros2_ws/build/talker', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/vsadnik/ros2_ws/install/talker', 'merge_install': False, 'path': '/home/vsadnik/ros2_ws/src/talker', 'symlink_install': False, 'test_result_base': None}
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_service_client' build argument 'cmake_args' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_service_client' build argument 'cmake_target' from command line to 'None'
+[0.352s] Level 5:colcon.colcon_core.verb:set package 'my_service_client' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'my_service_client' build argument 'cmake_clean_cache' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'my_service_client' build argument 'cmake_clean_first' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'my_service_client' build argument 'cmake_force_configure' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'my_service_client' build argument 'ament_cmake_args' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'my_service_client' build argument 'catkin_cmake_args' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'my_service_client' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.353s] DEBUG:colcon.colcon_core.verb:Building package 'my_service_client' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/vsadnik/ros2_ws/build/my_service_client', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/vsadnik/ros2_ws/install/my_service_client', 'merge_install': False, 'path': '/home/vsadnik/ros2_ws/src/my_service_client', 'symlink_install': False, 'test_result_base': None}
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'my_service_server' build argument 'cmake_args' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'my_service_server' build argument 'cmake_target' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'my_service_server' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'my_service_server' build argument 'cmake_clean_cache' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'my_service_server' build argument 'cmake_clean_first' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'my_service_server' build argument 'cmake_force_configure' from command line to 'False'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'my_service_server' build argument 'ament_cmake_args' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'my_service_server' build argument 'catkin_cmake_args' from command line to 'None'
+[0.353s] Level 5:colcon.colcon_core.verb:set package 'my_service_server' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.353s] DEBUG:colcon.colcon_core.verb:Building package 'my_service_server' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/vsadnik/ros2_ws/build/my_service_server', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/vsadnik/ros2_ws/install/my_service_server', 'merge_install': False, 'path': '/home/vsadnik/ros2_ws/src/my_service_server', 'symlink_install': False, 'test_result_base': None}
+[0.353s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.354s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.354s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/vsadnik/ros2_ws/src/my_interfaces' with build type 'ament_cmake'
+[0.354s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/vsadnik/ros2_ws/src/my_interfaces'
+[0.359s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.359s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.359s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.363s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/vsadnik/ros2_ws/src/listener' with build type 'ament_python'
+[0.363s] Level 1:colcon.colcon_core.shell:create_environment_hook('listener', 'ament_prefix_path')
+[0.363s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vsadnik/ros2_ws/install/listener/share/listener/hook/ament_prefix_path.ps1'
+[0.364s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vsadnik/ros2_ws/install/listener/share/listener/hook/ament_prefix_path.dsv'
+[0.364s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vsadnik/ros2_ws/install/listener/share/listener/hook/ament_prefix_path.sh'
+[0.365s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.365s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.368s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/vsadnik/ros2_ws/src/my_calculate_action' with build type 'ament_python'
+[0.368s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_calculate_action', 'ament_prefix_path')
+[0.368s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vsadnik/ros2_ws/install/my_calculate_action/share/my_calculate_action/hook/ament_prefix_path.ps1'
+[0.370s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vsadnik/ros2_ws/install/my_calculate_action/share/my_calculate_action/hook/ament_prefix_path.dsv'
+[0.371s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vsadnik/ros2_ws/install/my_calculate_action/share/my_calculate_action/hook/ament_prefix_path.sh'
+[0.371s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.371s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.374s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/vsadnik/ros2_ws/src/my_turtle_controller' with build type 'ament_python'
+[0.374s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_turtle_controller', 'ament_prefix_path')
+[0.374s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vsadnik/ros2_ws/install/my_turtle_controller/share/my_turtle_controller/hook/ament_prefix_path.ps1'
+[0.375s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vsadnik/ros2_ws/install/my_turtle_controller/share/my_turtle_controller/hook/ament_prefix_path.dsv'
+[0.375s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vsadnik/ros2_ws/install/my_turtle_controller/share/my_turtle_controller/hook/ament_prefix_path.sh'
+[0.375s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.375s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.378s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/vsadnik/ros2_ws/src/talker' with build type 'ament_python'
+[0.378s] Level 1:colcon.colcon_core.shell:create_environment_hook('talker', 'ament_prefix_path')
+[0.378s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vsadnik/ros2_ws/install/talker/share/talker/hook/ament_prefix_path.ps1'
+[0.379s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vsadnik/ros2_ws/install/talker/share/talker/hook/ament_prefix_path.dsv'
+[0.379s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vsadnik/ros2_ws/install/talker/share/talker/hook/ament_prefix_path.sh'
+[0.379s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.379s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.387s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vsadnik/ros2_ws/build/my_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/vsadnik/ros2_ws/install/talker:/home/vsadnik/ros2_ws/install/my_turtle_controller:/home/vsadnik/ros2_ws/install/my_service_server:/home/vsadnik/ros2_ws/install/my_service_client:/home/vsadnik/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vsadnik/ros2_ws/src/my_interfaces -DCMAKE_INSTALL_PREFIX=/home/vsadnik/ros2_ws/install/my_interfaces
+[0.537s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/vsadnik/ros2_ws/src/listener'
+[0.537s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.538s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.709s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/vsadnik/ros2_ws/src/my_calculate_action'
+[0.710s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.710s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.842s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/vsadnik/ros2_ws/src/my_turtle_controller'
+[0.843s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.843s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.978s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/vsadnik/ros2_ws/src/talker'
+[0.978s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.978s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.511s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vsadnik/ros2_ws/src/talker': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vsadnik/ros2_ws/build/talker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vsadnik/ros2_ws/install/talker/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/talker build --build-base /home/vsadnik/ros2_ws/build/talker/build install --record /home/vsadnik/ros2_ws/build/talker/install.log --single-version-externally-managed install_data
+[1.513s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vsadnik/ros2_ws/src/my_calculate_action': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vsadnik/ros2_ws/build/my_calculate_action/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vsadnik/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_calculate_action build --build-base /home/vsadnik/ros2_ws/build/my_calculate_action/build install --record /home/vsadnik/ros2_ws/build/my_calculate_action/install.log --single-version-externally-managed install_data
+[1.515s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vsadnik/ros2_ws/src/listener': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vsadnik/ros2_ws/build/listener/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vsadnik/ros2_ws/install/listener/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/listener build --build-base /home/vsadnik/ros2_ws/build/listener/build install --record /home/vsadnik/ros2_ws/build/listener/install.log --single-version-externally-managed install_data
+[1.529s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vsadnik/ros2_ws/src/my_turtle_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vsadnik/ros2_ws/build/my_turtle_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vsadnik/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_turtle_controller build --build-base /home/vsadnik/ros2_ws/build/my_turtle_controller/build install --record /home/vsadnik/ros2_ws/build/my_turtle_controller/install.log --single-version-externally-managed install_data
+[1.842s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vsadnik/ros2_ws/src/talker' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vsadnik/ros2_ws/build/talker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vsadnik/ros2_ws/install/talker/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/talker build --build-base /home/vsadnik/ros2_ws/build/talker/build install --record /home/vsadnik/ros2_ws/build/talker/install.log --single-version-externally-managed install_data
+[1.848s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/talker' for CMake module files
+[1.849s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/talker' for CMake config files
+[1.850s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/talker/lib'
+[1.850s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/talker/bin'
+[1.850s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/talker/lib/pkgconfig/talker.pc'
+[1.850s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/talker/lib/python3.12/site-packages'
+[1.850s] Level 1:colcon.colcon_core.shell:create_environment_hook('talker', 'pythonpath')
+[1.850s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vsadnik/ros2_ws/install/talker/share/talker/hook/pythonpath.ps1'
+[1.851s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vsadnik/ros2_ws/install/talker/share/talker/hook/pythonpath.dsv'
+[1.851s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vsadnik/ros2_ws/install/talker/share/talker/hook/pythonpath.sh'
+[1.852s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/talker/bin'
+[1.852s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(talker)
+[1.852s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/talker/share/talker/package.ps1'
+[1.852s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/vsadnik/ros2_ws/install/talker/share/talker/package.dsv'
+[1.853s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/talker/share/talker/package.sh'
+[1.854s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/talker/share/talker/package.bash'
+[1.855s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/talker/share/talker/package.zsh'
+[1.856s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/vsadnik/ros2_ws/install/talker/share/colcon-core/packages/talker)
+[1.877s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/listener' for CMake module files
+[1.877s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vsadnik/ros2_ws/src/listener' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vsadnik/ros2_ws/build/listener/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vsadnik/ros2_ws/install/listener/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/listener build --build-base /home/vsadnik/ros2_ws/build/listener/build install --record /home/vsadnik/ros2_ws/build/listener/install.log --single-version-externally-managed install_data
+[1.878s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/listener' for CMake config files
+[1.879s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/listener/lib'
+[1.879s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/listener/bin'
+[1.879s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/listener/lib/pkgconfig/listener.pc'
+[1.880s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/listener/lib/python3.12/site-packages'
+[1.880s] Level 1:colcon.colcon_core.shell:create_environment_hook('listener', 'pythonpath')
+[1.880s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vsadnik/ros2_ws/install/listener/share/listener/hook/pythonpath.ps1'
+[1.880s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vsadnik/ros2_ws/install/listener/share/listener/hook/pythonpath.dsv'
+[1.881s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vsadnik/ros2_ws/install/listener/share/listener/hook/pythonpath.sh'
+[1.881s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/listener/bin'
+[1.881s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(listener)
+[1.881s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/listener/share/listener/package.ps1'
+[1.882s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/vsadnik/ros2_ws/install/listener/share/listener/package.dsv'
+[1.882s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/listener/share/listener/package.sh'
+[1.882s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/listener/share/listener/package.bash'
+[1.883s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/listener/share/listener/package.zsh'
+[1.883s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/vsadnik/ros2_ws/install/listener/share/colcon-core/packages/listener)
+[1.884s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_calculate_action' for CMake module files
+[1.885s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vsadnik/ros2_ws/src/my_calculate_action' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vsadnik/ros2_ws/build/my_calculate_action/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vsadnik/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_calculate_action build --build-base /home/vsadnik/ros2_ws/build/my_calculate_action/build install --record /home/vsadnik/ros2_ws/build/my_calculate_action/install.log --single-version-externally-managed install_data
+[1.886s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_calculate_action' for CMake config files
+[1.886s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_calculate_action/lib'
+[1.886s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_calculate_action/bin'
+[1.886s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_calculate_action/lib/pkgconfig/my_calculate_action.pc'
+[1.886s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages'
+[1.886s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_calculate_action', 'pythonpath')
+[1.887s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vsadnik/ros2_ws/install/my_calculate_action/share/my_calculate_action/hook/pythonpath.ps1'
+[1.887s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vsadnik/ros2_ws/install/my_calculate_action/share/my_calculate_action/hook/pythonpath.dsv'
+[1.887s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vsadnik/ros2_ws/install/my_calculate_action/share/my_calculate_action/hook/pythonpath.sh'
+[1.888s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_calculate_action/bin'
+[1.888s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_calculate_action)
+[1.888s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/my_calculate_action/share/my_calculate_action/package.ps1'
+[1.888s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/vsadnik/ros2_ws/install/my_calculate_action/share/my_calculate_action/package.dsv'
+[1.888s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/my_calculate_action/share/my_calculate_action/package.sh'
+[1.889s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/my_calculate_action/share/my_calculate_action/package.bash'
+[1.889s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/my_calculate_action/share/my_calculate_action/package.zsh'
+[1.889s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/vsadnik/ros2_ws/install/my_calculate_action/share/colcon-core/packages/my_calculate_action)
+[1.915s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_turtle_controller' for CMake module files
+[1.915s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vsadnik/ros2_ws/src/my_turtle_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vsadnik/ros2_ws/build/my_turtle_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vsadnik/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_turtle_controller build --build-base /home/vsadnik/ros2_ws/build/my_turtle_controller/build install --record /home/vsadnik/ros2_ws/build/my_turtle_controller/install.log --single-version-externally-managed install_data
+[1.916s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_turtle_controller' for CMake config files
+[1.917s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_turtle_controller/lib'
+[1.917s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_turtle_controller/bin'
+[1.917s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_turtle_controller/lib/pkgconfig/my_turtle_controller.pc'
+[1.917s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages'
+[1.917s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_turtle_controller', 'pythonpath')
+[1.918s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vsadnik/ros2_ws/install/my_turtle_controller/share/my_turtle_controller/hook/pythonpath.ps1'
+[1.918s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vsadnik/ros2_ws/install/my_turtle_controller/share/my_turtle_controller/hook/pythonpath.dsv'
+[1.918s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vsadnik/ros2_ws/install/my_turtle_controller/share/my_turtle_controller/hook/pythonpath.sh'
+[1.919s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_turtle_controller/bin'
+[1.919s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_turtle_controller)
+[1.919s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/my_turtle_controller/share/my_turtle_controller/package.ps1'
+[1.920s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/vsadnik/ros2_ws/install/my_turtle_controller/share/my_turtle_controller/package.dsv'
+[1.920s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/my_turtle_controller/share/my_turtle_controller/package.sh'
+[1.920s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/my_turtle_controller/share/my_turtle_controller/package.bash'
+[1.920s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/my_turtle_controller/share/my_turtle_controller/package.zsh'
+[1.921s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/vsadnik/ros2_ws/install/my_turtle_controller/share/colcon-core/packages/my_turtle_controller)
+[2.444s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vsadnik/ros2_ws/build/my_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/vsadnik/ros2_ws/install/talker:/home/vsadnik/ros2_ws/install/my_turtle_controller:/home/vsadnik/ros2_ws/install/my_service_server:/home/vsadnik/ros2_ws/install/my_service_client:/home/vsadnik/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vsadnik/ros2_ws/src/my_interfaces -DCMAKE_INSTALL_PREFIX=/home/vsadnik/ros2_ws/install/my_interfaces
+[2.457s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_interfaces)
+[2.457s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_interfaces' for CMake module files
+[2.458s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_interfaces' for CMake config files
+[2.458s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_interfaces/bin'
+[2.458s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_interfaces/lib/pkgconfig/my_interfaces.pc'
+[2.458s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages'
+[2.458s] Level 1:colcon.colcon_core.environment:checking '/home/vsadnik/ros2_ws/install/my_interfaces/bin'
+[2.458s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/package.ps1'
+[2.460s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/package.dsv'
+[2.460s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/package.sh'
+[2.460s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/package.bash'
+[2.460s] INFO:colcon.colcon_core.shell:Creating package script '/home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/package.zsh'
+[2.461s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/vsadnik/ros2_ws/install/my_interfaces/share/colcon-core/packages/my_interfaces)
+[2.471s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.472s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.472s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[2.472s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.500s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[2.500s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.500s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.500s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.501s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[2.501s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.501s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/vsadnik/ros2_ws/install/local_setup.ps1'
+[2.502s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/vsadnik/ros2_ws/install/_local_setup_util_ps1.py'
+[2.503s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/vsadnik/ros2_ws/install/setup.ps1'
+[2.504s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/vsadnik/ros2_ws/install/local_setup.sh'
+[2.504s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/vsadnik/ros2_ws/install/_local_setup_util_sh.py'
+[2.505s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/vsadnik/ros2_ws/install/setup.sh'
+[2.506s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/vsadnik/ros2_ws/install/local_setup.bash'
+[2.506s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/vsadnik/ros2_ws/install/setup.bash'
+[2.507s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/vsadnik/ros2_ws/install/local_setup.zsh'
+[2.508s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/vsadnik/ros2_ws/install/setup.zsh'

@@ -1,0 +1,37 @@
+[0.952s] Invoking command in '/home/vsadnik/ros2_ws/src/my_service_client': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vsadnik/ros2_ws/build/my_service_client/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vsadnik/ros2_ws/install/my_service_client/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/talker/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/my_service_server/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/listener/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_service_client build --build-base /home/vsadnik/ros2_ws/build/my_service_client/build install --record /home/vsadnik/ros2_ws/build/my_service_client/install.log --single-version-externally-managed install_data
+[1.101s] running egg_info
+[1.101s] creating ../../build/my_service_client/my_service_client.egg-info
+[1.110s] writing ../../build/my_service_client/my_service_client.egg-info/PKG-INFO
+[1.111s] writing dependency_links to ../../build/my_service_client/my_service_client.egg-info/dependency_links.txt
+[1.111s] writing entry points to ../../build/my_service_client/my_service_client.egg-info/entry_points.txt
+[1.111s] writing requirements to ../../build/my_service_client/my_service_client.egg-info/requires.txt
+[1.111s] writing top-level names to ../../build/my_service_client/my_service_client.egg-info/top_level.txt
+[1.111s] writing manifest file '../../build/my_service_client/my_service_client.egg-info/SOURCES.txt'
+[1.132s] reading manifest file '../../build/my_service_client/my_service_client.egg-info/SOURCES.txt'
+[1.133s] writing manifest file '../../build/my_service_client/my_service_client.egg-info/SOURCES.txt'
+[1.133s] running build
+[1.133s] running build_py
+[1.133s] creating /home/vsadnik/ros2_ws/build/my_service_client/build
+[1.133s] creating /home/vsadnik/ros2_ws/build/my_service_client/build/lib
+[1.134s] creating /home/vsadnik/ros2_ws/build/my_service_client/build/lib/my_service_client
+[1.134s] copying my_service_client/__init__.py -> /home/vsadnik/ros2_ws/build/my_service_client/build/lib/my_service_client
+[1.134s] copying my_service_client/client_node.py -> /home/vsadnik/ros2_ws/build/my_service_client/build/lib/my_service_client
+[1.135s] running install
+[1.138s] running install_lib
+[1.148s] creating /home/vsadnik/ros2_ws/install/my_service_client/lib/python3.12/site-packages/my_service_client
+[1.148s] copying /home/vsadnik/ros2_ws/build/my_service_client/build/lib/my_service_client/__init__.py -> /home/vsadnik/ros2_ws/install/my_service_client/lib/python3.12/site-packages/my_service_client
+[1.148s] copying /home/vsadnik/ros2_ws/build/my_service_client/build/lib/my_service_client/client_node.py -> /home/vsadnik/ros2_ws/install/my_service_client/lib/python3.12/site-packages/my_service_client
+[1.149s] byte-compiling /home/vsadnik/ros2_ws/install/my_service_client/lib/python3.12/site-packages/my_service_client/__init__.py to __init__.cpython-312.pyc
+[1.149s] byte-compiling /home/vsadnik/ros2_ws/install/my_service_client/lib/python3.12/site-packages/my_service_client/client_node.py to client_node.cpython-312.pyc
+[1.150s] running install_data
+[1.150s] creating /home/vsadnik/ros2_ws/install/my_service_client/share/ament_index
+[1.150s] creating /home/vsadnik/ros2_ws/install/my_service_client/share/ament_index/resource_index
+[1.150s] creating /home/vsadnik/ros2_ws/install/my_service_client/share/ament_index/resource_index/packages
+[1.151s] copying resource/my_service_client -> /home/vsadnik/ros2_ws/install/my_service_client/share/ament_index/resource_index/packages
+[1.151s] copying package.xml -> /home/vsadnik/ros2_ws/install/my_service_client/share/my_service_client
+[1.151s] running install_egg_info
+[1.161s] Copying ../../build/my_service_client/my_service_client.egg-info to /home/vsadnik/ros2_ws/install/my_service_client/lib/python3.12/site-packages/my_service_client-0.0.0-py3.12.egg-info
+[1.162s] running install_scripts
+[1.239s] Installing velocity_client script to /home/vsadnik/ros2_ws/install/my_service_client/lib/my_service_client
+[1.240s] writing list of installed files to '/home/vsadnik/ros2_ws/build/my_service_client/install.log'
+[1.258s] Invoked command in '/home/vsadnik/ros2_ws/src/my_service_client' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vsadnik/ros2_ws/build/my_service_client/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vsadnik/ros2_ws/install/my_service_client/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/talker/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/my_service_server/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/listener/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_service_client build --build-base /home/vsadnik/ros2_ws/build/my_service_client/build install --record /home/vsadnik/ros2_ws/build/my_service_client/install.log --single-version-externally-managed install_data

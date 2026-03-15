@@ -1,0 +1,272 @@
+[0.024s] Invoking command in '/home/vsadnik/ros2_ws/build/my_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/vsadnik/ros2_ws/install/talker:/home/vsadnik/ros2_ws/install/my_turtle_controller:/home/vsadnik/ros2_ws/install/my_service_server:/home/vsadnik/ros2_ws/install/my_service_client:/home/vsadnik/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vsadnik/ros2_ws/src/my_interfaces -DCMAKE_INSTALL_PREFIX=/home/vsadnik/ros2_ws/install/my_interfaces
+[0.456s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.456s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.456s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.457s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.457s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.977s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.371s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.815s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.821s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[1.925s] -- Found PythonExtra: /usr/bin/python3  
+[2.316s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[2.351s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.402s] -- Added test 'lint_cmake' to check CMake code style
+[2.404s] -- Added test 'xmllint' to check XML markup files
+[2.409s] -- Configuring done (2.4s)
+[2.468s] -- Generating done (0.0s)
+[2.478s] -- Build files have been written to: /home/vsadnik/ros2_ws/build/my_interfaces
+[2.485s] Invoked command in '/home/vsadnik/ros2_ws/build/my_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/vsadnik/ros2_ws/install/talker:/home/vsadnik/ros2_ws/install/my_turtle_controller:/home/vsadnik/ros2_ws/install/my_service_server:/home/vsadnik/ros2_ws/install/my_service_client:/home/vsadnik/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vsadnik/ros2_ws/src/my_interfaces -DCMAKE_INSTALL_PREFIX=/home/vsadnik/ros2_ws/install/my_interfaces
+[2.486s] Invoking command in '/home/vsadnik/ros2_ws/build/my_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/vsadnik/ros2_ws/install/talker:/home/vsadnik/ros2_ws/install/my_turtle_controller:/home/vsadnik/ros2_ws/install/my_service_server:/home/vsadnik/ros2_ws/install/my_service_client:/home/vsadnik/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vsadnik/ros2_ws/build/my_interfaces -- -j12 -l12
+[2.542s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[2.550s] [  2%] Built target ament_cmake_python_copy_my_interfaces
+[2.687s] running egg_info
+[2.687s] creating my_interfaces.egg-info
+[2.699s] writing my_interfaces.egg-info/PKG-INFO
+[2.699s] writing dependency_links to my_interfaces.egg-info/dependency_links.txt
+[2.699s] writing top-level names to my_interfaces.egg-info/top_level.txt
+[2.699s] writing manifest file 'my_interfaces.egg-info/SOURCES.txt'
+[2.703s] [  2%] Built target my_interfaces__rosidl_generator_type_description
+[2.715s] [  4%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.728s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.731s] reading manifest file 'my_interfaces.egg-info/SOURCES.txt'
+[2.732s] writing manifest file 'my_interfaces.egg-info/SOURCES.txt'
+[2.755s] [  6%] Built target ament_cmake_python_build_my_interfaces_egg
+[3.026s] [  6%] Built target my_interfaces__cpp
+[3.052s] [  9%] [32mBuilding C object CMakeFiles/my_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_interfaces/srv/detail/set_velocity__functions.c.o[0m
+[3.052s] [ 11%] [32mBuilding C object CMakeFiles/my_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_interfaces/srv/detail/set_velocity__description.c.o[0m
+[3.052s] [ 13%] [32mBuilding C object CMakeFiles/my_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_interfaces/action/detail/summ_calculate__description.c.o[0m
+[3.053s] [ 15%] [32mBuilding C object CMakeFiles/my_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_interfaces/action/detail/summ_calculate__functions.c.o[0m
+[3.054s] [ 20%] [32mBuilding C object CMakeFiles/my_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_interfaces/srv/detail/set_velocity__type_support.c.o[0m
+[3.054s] [ 20%] [32mBuilding C object CMakeFiles/my_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_interfaces/action/detail/summ_calculate__type_support.c.o[0m
+[3.211s] [ 22%] [32m[1mLinking C shared library libmy_interfaces__rosidl_generator_c.so[0m
+[3.302s] [ 22%] Built target my_interfaces__rosidl_generator_c
+[3.314s] [ 25%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.315s] [ 27%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[3.315s] [ 31%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[3.315s] [ 31%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[3.316s] [ 34%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[3.316s] [ 36%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[3.578s] [ 40%] [32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_interfaces/srv/set_velocity__type_support.cpp.o[0m
+[3.578s] [ 40%] [32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_interfaces/srv/set_velocity__type_support.cpp.o[0m
+[3.579s] [ 43%] [32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_interfaces/action/summ_calculate__type_support.cpp.o[0m
+[3.580s] [ 45%] [32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_interfaces/action/summ_calculate__type_support.cpp.o[0m
+[3.624s] [ 50%] [32mBuilding C object CMakeFiles/my_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_interfaces/action/detail/summ_calculate__type_support.c.o[0m
+[3.624s] [ 50%] [32mBuilding C object CMakeFiles/my_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_interfaces/srv/detail/set_velocity__type_support.c.o[0m
+[3.625s] [ 54%] [32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_interfaces/action/detail/summ_calculate__type_support.cpp.o[0m
+[3.625s] [ 54%] [32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_interfaces/srv/detail/set_velocity__type_support.cpp.o[0m
+[3.691s] [ 56%] [32m[1mLinking C shared library libmy_interfaces__rosidl_typesupport_introspection_c.so[0m
+[3.694s] [ 59%] [32m[1mLinking CXX shared library libmy_interfaces__rosidl_typesupport_c.so[0m
+[3.712s] [ 61%] [32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces/srv/detail/dds_fastrtps/set_velocity__type_support.cpp.o[0m
+[3.713s] [ 63%] [32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_interfaces/action/detail/dds_fastrtps/summ_calculate__type_support.cpp.o[0m
+[3.773s] [ 63%] Built target my_interfaces__rosidl_typesupport_introspection_c
+[3.785s] [ 63%] Built target my_interfaces__rosidl_typesupport_c
+[3.794s] [ 65%] [32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_interfaces/srv/detail/set_velocity__type_support_c.cpp.o[0m
+[3.796s] [ 68%] [32mBuilding CXX object CMakeFiles/my_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_interfaces/action/detail/summ_calculate__type_support_c.cpp.o[0m
+[4.204s] [ 70%] [32m[1mLinking CXX shared library libmy_interfaces__rosidl_typesupport_cpp.so[0m
+[4.206s] [ 72%] [32m[1mLinking CXX shared library libmy_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[4.284s] [ 75%] [32m[1mLinking CXX shared library libmy_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[4.311s] [ 75%] Built target my_interfaces__rosidl_typesupport_introspection_cpp
+[4.319s] [ 75%] Built target my_interfaces__rosidl_typesupport_cpp
+[4.408s] [ 75%] Built target my_interfaces__rosidl_typesupport_fastrtps_c
+[4.468s] [ 77%] [32m[1mLinking CXX shared library libmy_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[4.587s] [ 77%] Built target my_interfaces__rosidl_typesupport_fastrtps_cpp
+[4.609s] [ 77%] Built target my_interfaces
+[4.631s] [ 79%] [34m[1mGenerating Python code for ROS interfaces[0m
+[5.097s] [ 79%] Built target my_interfaces__py
+[5.119s] [ 81%] [32mBuilding C object CMakeFiles/my_interfaces__rosidl_generator_py.dir/rosidl_generator_py/my_interfaces/srv/_set_velocity_s.c.o[0m
+[5.120s] [ 84%] [32mBuilding C object CMakeFiles/my_interfaces__rosidl_generator_py.dir/rosidl_generator_py/my_interfaces/action/_summ_calculate_s.c.o[0m
+[5.306s] [ 86%] [32m[1mLinking C shared library libmy_interfaces__rosidl_generator_py.so[0m
+[5.393s] [ 86%] Built target my_interfaces__rosidl_generator_py
+[5.416s] [ 90%] [32mBuilding C object CMakeFiles/my_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/my_interfaces/_my_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[5.416s] [ 90%] [32mBuilding C object CMakeFiles/my_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/my_interfaces/_my_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[5.416s] [ 93%] [32mBuilding C object CMakeFiles/my_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/my_interfaces/_my_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[5.525s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/my_interfaces/my_interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[5.525s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/my_interfaces/my_interfaces_s__rosidl_typesupport_c.so[0m
+[5.527s] [100%] [32m[1mLinking C shared module rosidl_generator_py/my_interfaces/my_interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[5.592s] [100%] Built target my_interfaces_s__rosidl_typesupport_c
+[5.592s] [100%] Built target my_interfaces_s__rosidl_typesupport_introspection_c
+[5.592s] [100%] Built target my_interfaces_s__rosidl_typesupport_fastrtps_c
+[5.606s] Invoked command in '/home/vsadnik/ros2_ws/build/my_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/vsadnik/ros2_ws/install/talker:/home/vsadnik/ros2_ws/install/my_turtle_controller:/home/vsadnik/ros2_ws/install/my_service_server:/home/vsadnik/ros2_ws/install/my_service_client:/home/vsadnik/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vsadnik/ros2_ws/build/my_interfaces -- -j12 -l12
+[5.616s] Invoking command in '/home/vsadnik/ros2_ws/build/my_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/vsadnik/ros2_ws/install/talker:/home/vsadnik/ros2_ws/install/my_turtle_controller:/home/vsadnik/ros2_ws/install/my_service_server:/home/vsadnik/ros2_ws/install/my_service_client:/home/vsadnik/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vsadnik/ros2_ws/build/my_interfaces
+[5.626s] -- Install configuration: ""
+[5.627s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/ament_index/resource_index/rosidl_interfaces/my_interfaces
+[5.627s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/srv/SetVelocity.json
+[5.628s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/action/SummCalculate.json
+[5.628s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces
+[5.630s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/msg
+[5.630s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/msg/rosidl_generator_c__visibility_control.h
+[5.630s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv
+[5.631s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail
+[5.631s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail/set_velocity__type_support.h
+[5.631s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail/set_velocity__functions.c
+[5.632s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail/set_velocity__struct.h
+[5.632s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail/set_velocity__type_support.c
+[5.632s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail/set_velocity__functions.h
+[5.632s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail/set_velocity__description.c
+[5.632s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/set_velocity.h
+[5.633s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action
+[5.633s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail
+[5.633s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail/summ_calculate__description.c
+[5.634s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail/summ_calculate__struct.h
+[5.634s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail/summ_calculate__functions.h
+[5.634s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail/summ_calculate__type_support.c
+[5.634s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail/summ_calculate__functions.c
+[5.635s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail/summ_calculate__type_support.h
+[5.635s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/summ_calculate.h
+[5.635s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/environment/library_path.sh
+[5.635s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/environment/library_path.dsv
+[5.636s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/libmy_interfaces__rosidl_generator_c.so
+[5.637s] -- Set non-toolchain portion of runtime path of "/home/vsadnik/ros2_ws/install/my_interfaces/lib/libmy_interfaces__rosidl_generator_c.so" to ""
+[5.637s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces
+[5.637s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/msg
+[5.637s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[5.637s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv
+[5.637s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail
+[5.638s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail/set_velocity__rosidl_typesupport_fastrtps_c.h
+[5.638s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action
+[5.638s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail
+[5.638s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail/summ_calculate__rosidl_typesupport_fastrtps_c.h
+[5.638s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_fastrtps_c.so
+[5.638s] -- Set non-toolchain portion of runtime path of "/home/vsadnik/ros2_ws/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[5.638s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces
+[5.638s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/msg
+[5.638s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[5.639s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv
+[5.639s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail
+[5.639s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail/set_velocity__rosidl_typesupport_introspection_c.h
+[5.639s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail/set_velocity__type_support.c
+[5.639s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action
+[5.639s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail
+[5.639s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail/summ_calculate__rosidl_typesupport_introspection_c.h
+[5.639s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail/summ_calculate__type_support.c
+[5.639s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_introspection_c.so
+[5.640s] -- Set non-toolchain portion of runtime path of "/home/vsadnik/ros2_ws/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[5.640s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_c.so
+[5.640s] -- Set non-toolchain portion of runtime path of "/home/vsadnik/ros2_ws/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_c.so" to ""
+[5.641s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces
+[5.641s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/msg
+[5.641s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[5.641s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv
+[5.641s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail
+[5.641s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail/set_velocity__type_support.hpp
+[5.641s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail/set_velocity__traits.hpp
+[5.641s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail/set_velocity__builder.hpp
+[5.642s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail/set_velocity__struct.hpp
+[5.642s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/set_velocity.hpp
+[5.642s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action
+[5.642s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail
+[5.642s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail/summ_calculate__type_support.hpp
+[5.642s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail/summ_calculate__struct.hpp
+[5.642s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail/summ_calculate__traits.hpp
+[5.643s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail/summ_calculate__builder.hpp
+[5.643s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/summ_calculate.hpp
+[5.643s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces
+[5.643s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/msg
+[5.643s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[5.643s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv
+[5.643s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail
+[5.644s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail/set_velocity__rosidl_typesupport_fastrtps_cpp.hpp
+[5.644s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail/dds_fastrtps
+[5.644s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action
+[5.644s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail
+[5.644s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail/dds_fastrtps
+[5.644s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail/summ_calculate__rosidl_typesupport_fastrtps_cpp.hpp
+[5.645s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[5.646s] -- Set non-toolchain portion of runtime path of "/home/vsadnik/ros2_ws/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[5.646s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces
+[5.646s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv
+[5.646s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail
+[5.646s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail/set_velocity__type_support.cpp
+[5.646s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/srv/detail/set_velocity__rosidl_typesupport_introspection_cpp.hpp
+[5.646s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action
+[5.646s] -- Up-to-date: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail
+[5.646s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail/summ_calculate__rosidl_typesupport_introspection_cpp.hpp
+[5.647s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/include/my_interfaces/my_interfaces/action/detail/summ_calculate__type_support.cpp
+[5.647s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_introspection_cpp.so
+[5.647s] -- Set non-toolchain portion of runtime path of "/home/vsadnik/ros2_ws/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[5.648s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_cpp.so
+[5.648s] -- Set non-toolchain portion of runtime path of "/home/vsadnik/ros2_ws/install/my_interfaces/lib/libmy_interfaces__rosidl_typesupport_cpp.so" to ""
+[5.648s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/environment/pythonpath.sh
+[5.648s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/environment/pythonpath.dsv
+[5.648s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces-0.0.0-py3.12.egg-info
+[5.649s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[5.649s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[5.650s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[5.650s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[5.650s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces
+[5.650s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/my_interfaces_s__rosidl_typesupport_introspection_c.so
+[5.650s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/_my_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[5.651s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/_my_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[5.651s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/my_interfaces_s__rosidl_typesupport_c.so
+[5.651s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/_my_interfaces_s.ep.rosidl_typesupport_c.c
+[5.651s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/srv
+[5.652s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/srv/_set_velocity_s.c
+[5.652s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/srv/_set_velocity.py
+[5.652s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/srv/__init__.py
+[5.652s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/my_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[5.652s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/action
+[5.653s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/action/_summ_calculate.py
+[5.653s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/action/_summ_calculate_s.c
+[5.653s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/action/__init__.py
+[5.653s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/__init__.py
+[5.691s] Listing '/home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces'...
+[5.691s] Compiling '/home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/__init__.py'...
+[5.691s] Listing '/home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/action'...
+[5.691s] Compiling '/home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/action/__init__.py'...
+[5.691s] Compiling '/home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/action/_summ_calculate.py'...
+[5.691s] Listing '/home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/srv'...
+[5.691s] Compiling '/home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/srv/__init__.py'...
+[5.691s] Compiling '/home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/srv/_set_velocity.py'...
+[5.695s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/my_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[5.696s] -- Set non-toolchain portion of runtime path of "/home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/my_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""
+[5.696s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/my_interfaces_s__rosidl_typesupport_introspection_c.so
+[5.696s] -- Set non-toolchain portion of runtime path of "/home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/my_interfaces_s__rosidl_typesupport_introspection_c.so" to ""
+[5.697s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/my_interfaces_s__rosidl_typesupport_c.so
+[5.697s] -- Set non-toolchain portion of runtime path of "/home/vsadnik/ros2_ws/install/my_interfaces/lib/python3.12/site-packages/my_interfaces/my_interfaces_s__rosidl_typesupport_c.so" to ""
+[5.697s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/lib/libmy_interfaces__rosidl_generator_py.so
+[5.698s] -- Set non-toolchain portion of runtime path of "/home/vsadnik/ros2_ws/install/my_interfaces/lib/libmy_interfaces__rosidl_generator_py.so" to ""
+[5.698s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/srv/SetVelocity.idl
+[5.698s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/action/SummCalculate.idl
+[5.698s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/srv/SetVelocity.srv
+[5.698s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/action/SummCalculate.action
+[5.699s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/ament_index/resource_index/package_run_dependencies/my_interfaces
+[5.700s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/ament_index/resource_index/parent_prefix_path/my_interfaces
+[5.700s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/environment/ament_prefix_path.sh
+[5.700s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/environment/ament_prefix_path.dsv
+[5.700s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/environment/path.sh
+[5.700s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/environment/path.dsv
+[5.701s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/local_setup.bash
+[5.701s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/local_setup.sh
+[5.701s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/local_setup.zsh
+[5.701s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/local_setup.dsv
+[5.701s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/package.dsv
+[5.702s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/ament_index/resource_index/packages/my_interfaces
+[5.703s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/export_my_interfaces__rosidl_generator_cExport.cmake
+[5.703s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/export_my_interfaces__rosidl_generator_cExport-noconfig.cmake
+[5.703s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/export_my_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[5.703s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/export_my_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[5.704s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[5.704s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[5.704s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_typesupport_cExport.cmake
+[5.704s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[5.704s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/export_my_interfaces__rosidl_generator_cppExport.cmake
+[5.705s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/export_my_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[5.705s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/export_my_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[5.705s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[5.705s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[5.705s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_typesupport_cppExport.cmake
+[5.706s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/my_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[5.706s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/export_my_interfaces__rosidl_generator_pyExport.cmake
+[5.706s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/export_my_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[5.706s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/rosidl_cmake-extras.cmake
+[5.707s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.707s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.707s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[5.707s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[5.707s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[5.708s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[5.708s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/my_interfacesConfig.cmake
+[5.708s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/cmake/my_interfacesConfig-version.cmake
+[5.708s] -- Installing: /home/vsadnik/ros2_ws/install/my_interfaces/share/my_interfaces/package.xml
+[5.711s] Invoked command in '/home/vsadnik/ros2_ws/build/my_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/vsadnik/ros2_ws/install/talker:/home/vsadnik/ros2_ws/install/my_turtle_controller:/home/vsadnik/ros2_ws/install/my_service_server:/home/vsadnik/ros2_ws/install/my_service_client:/home/vsadnik/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vsadnik/ros2_ws/build/my_interfaces

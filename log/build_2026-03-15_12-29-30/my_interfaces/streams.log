@@ -1,0 +1,35 @@
+[0.032s] Invoking command in '/home/vsadnik/ros2_ws/build/my_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/vsadnik/ros2_ws/install/talker:/home/vsadnik/ros2_ws/install/my_turtle_controller:/home/vsadnik/ros2_ws/install/my_service_server:/home/vsadnik/ros2_ws/install/my_service_client:/home/vsadnik/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vsadnik/ros2_ws/src/my_interfaces -DCMAKE_INSTALL_PREFIX=/home/vsadnik/ros2_ws/install/my_interfaces
+[0.494s] -- The C compiler identification is GNU 13.3.0
+[0.494s] [33mCMake Warning (dev) at CMakeLists.txt:16:
+[0.495s]   Syntax Warning in cmake code at column 21
+[0.495s] 
+[0.495s]   Argument not separated from preceding token by whitespace.
+[0.495s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.495s] [0m
+[0.683s] -- The CXX compiler identification is GNU 13.3.0
+[1.040s] -- Detecting C compiler ABI info
+[1.260s] -- Detecting C compiler ABI info - done
+[1.266s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.266s] -- Detecting C compile features
+[1.266s] -- Detecting C compile features - done
+[1.315s] -- Detecting CXX compiler ABI info
+[1.515s] -- Detecting CXX compiler ABI info - done
+[1.521s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.521s] -- Detecting CXX compile features
+[1.522s] -- Detecting CXX compile features - done
+[1.553s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.695s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.828s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.841s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.009s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.080s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[2.083s] [31mCMake Error at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:95 (message):
+[2.083s]   rosidl_generate_interfaces() the passed file 'srv/Velocity.srv' doesn't
+[2.083s]   exist relative to the CMAKE_CURRENT_SOURCE_DIR
+[2.084s]   '/home/vsadnik/ros2_ws/src/my_interfaces'
+[2.084s] Call Stack (most recent call first):
+[2.084s]   CMakeLists.txt:15 (rosidl_generate_interfaces)
+[2.084s] 
+[2.084s] [0m
+[2.084s] -- Configuring incomplete, errors occurred!
+[2.090s] Invoked command in '/home/vsadnik/ros2_ws/build/my_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/vsadnik/ros2_ws/install/talker:/home/vsadnik/ros2_ws/install/my_turtle_controller:/home/vsadnik/ros2_ws/install/my_service_server:/home/vsadnik/ros2_ws/install/my_service_client:/home/vsadnik/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vsadnik/ros2_ws/src/my_interfaces -DCMAKE_INSTALL_PREFIX=/home/vsadnik/ros2_ws/install/my_interfaces

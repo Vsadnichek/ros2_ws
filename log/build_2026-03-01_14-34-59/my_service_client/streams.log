@@ -1,0 +1,24 @@
+[0.701s] Invoking command in '/home/vsadnik/ros2_ws/src/my_service_client': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vsadnik/ros2_ws/build/my_service_client/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vsadnik/ros2_ws/install/my_service_client/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/my_service_client/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/talker/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/my_service_server/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/listener/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_service_client build --build-base /home/vsadnik/ros2_ws/build/my_service_client/build install --record /home/vsadnik/ros2_ws/build/my_service_client/install.log --single-version-externally-managed install_data
+[0.855s] running egg_info
+[0.864s] writing ../../build/my_service_client/my_service_client.egg-info/PKG-INFO
+[0.865s] writing dependency_links to ../../build/my_service_client/my_service_client.egg-info/dependency_links.txt
+[0.865s] writing entry points to ../../build/my_service_client/my_service_client.egg-info/entry_points.txt
+[0.865s] writing requirements to ../../build/my_service_client/my_service_client.egg-info/requires.txt
+[0.865s] writing top-level names to ../../build/my_service_client/my_service_client.egg-info/top_level.txt
+[0.885s] reading manifest file '../../build/my_service_client/my_service_client.egg-info/SOURCES.txt'
+[0.886s] writing manifest file '../../build/my_service_client/my_service_client.egg-info/SOURCES.txt'
+[0.886s] running build
+[0.886s] running build_py
+[0.886s] copying my_service_client/client_node.py -> /home/vsadnik/ros2_ws/build/my_service_client/build/lib/my_service_client
+[0.886s] running install
+[0.890s] running install_lib
+[0.901s] copying /home/vsadnik/ros2_ws/build/my_service_client/build/lib/my_service_client/client_node.py -> /home/vsadnik/ros2_ws/install/my_service_client/lib/python3.12/site-packages/my_service_client
+[0.901s] byte-compiling /home/vsadnik/ros2_ws/install/my_service_client/lib/python3.12/site-packages/my_service_client/client_node.py to client_node.cpython-312.pyc
+[0.902s] running install_data
+[0.902s] running install_egg_info
+[0.913s] removing '/home/vsadnik/ros2_ws/install/my_service_client/lib/python3.12/site-packages/my_service_client-0.0.0-py3.12.egg-info' (and everything under it)
+[0.913s] Copying ../../build/my_service_client/my_service_client.egg-info to /home/vsadnik/ros2_ws/install/my_service_client/lib/python3.12/site-packages/my_service_client-0.0.0-py3.12.egg-info
+[0.914s] running install_scripts
+[0.990s] Installing velocity_client script to /home/vsadnik/ros2_ws/install/my_service_client/lib/my_service_client
+[0.991s] writing list of installed files to '/home/vsadnik/ros2_ws/build/my_service_client/install.log'
+[1.007s] Invoked command in '/home/vsadnik/ros2_ws/src/my_service_client' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vsadnik/ros2_ws/build/my_service_client/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vsadnik/ros2_ws/install/my_service_client/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/my_service_interfaces/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/my_service_client/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/talker/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/my_turtle_controller/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/my_service_server/lib/python3.12/site-packages:/home/vsadnik/ros2_ws/install/listener/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_service_client build --build-base /home/vsadnik/ros2_ws/build/my_service_client/build install --record /home/vsadnik/ros2_ws/build/my_service_client/install.log --single-version-externally-managed install_data

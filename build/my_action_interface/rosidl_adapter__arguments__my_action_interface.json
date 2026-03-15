@@ -1,0 +1,6 @@
+{
+  "package_name": "my_action_interface",
+  "non_idl_tuples": [
+    "/home/vsadnik/ros2_ws/src/my_action_interface:action/SummCalculate.action"
+  ]
+}

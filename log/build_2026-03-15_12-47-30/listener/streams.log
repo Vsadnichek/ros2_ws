@@ -1,0 +1,21 @@
+[1.367s] Invoking command in '/home/vsadnik/ros2_ws/src/listener': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vsadnik/ros2_ws/build/listener/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vsadnik/ros2_ws/install/listener/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/listener build --build-base /home/vsadnik/ros2_ws/build/listener/build install --record /home/vsadnik/ros2_ws/build/listener/install.log --single-version-externally-managed install_data
+[1.551s] running egg_info
+[1.561s] writing ../../build/listener/listener.egg-info/PKG-INFO
+[1.562s] writing dependency_links to ../../build/listener/listener.egg-info/dependency_links.txt
+[1.562s] writing entry points to ../../build/listener/listener.egg-info/entry_points.txt
+[1.562s] writing requirements to ../../build/listener/listener.egg-info/requires.txt
+[1.562s] writing top-level names to ../../build/listener/listener.egg-info/top_level.txt
+[1.583s] reading manifest file '../../build/listener/listener.egg-info/SOURCES.txt'
+[1.584s] writing manifest file '../../build/listener/listener.egg-info/SOURCES.txt'
+[1.584s] running build
+[1.584s] running build_py
+[1.584s] running install
+[1.588s] running install_lib
+[1.600s] running install_data
+[1.600s] running install_egg_info
+[1.611s] removing '/home/vsadnik/ros2_ws/install/listener/lib/python3.12/site-packages/listener-0.0.0-py3.12.egg-info' (and everything under it)
+[1.612s] Copying ../../build/listener/listener.egg-info to /home/vsadnik/ros2_ws/install/listener/lib/python3.12/site-packages/listener-0.0.0-py3.12.egg-info
+[1.613s] running install_scripts
+[1.721s] Installing listener script to /home/vsadnik/ros2_ws/install/listener/lib/listener
+[1.722s] writing list of installed files to '/home/vsadnik/ros2_ws/build/listener/install.log'
+[1.754s] Invoked command in '/home/vsadnik/ros2_ws/src/listener' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vsadnik/ros2_ws/build/listener/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vsadnik/ros2_ws/install/listener/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/listener build --build-base /home/vsadnik/ros2_ws/build/listener/build install --record /home/vsadnik/ros2_ws/build/listener/install.log --single-version-externally-managed install_data

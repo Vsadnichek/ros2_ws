@@ -1,0 +1,6 @@
+{
+  "package_name": "my_service_interfaces",
+  "non_idl_tuples": [
+    "/home/vsadnik/ros2_ws/src/my_service_interfaces:srv/SetVelocity.srv"
+  ]
+}

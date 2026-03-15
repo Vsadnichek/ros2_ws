@@ -1,0 +1,21 @@
+[0.027s] Invoking command in '/home/vsadnik/ros2_ws/build/my_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/vsadnik/ros2_ws/install/talker:/home/vsadnik/ros2_ws/install/my_turtle_controller:/home/vsadnik/ros2_ws/install/my_service_server:/home/vsadnik/ros2_ws/install/my_service_client:/home/vsadnik/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vsadnik/ros2_ws/src/my_interfaces -DCMAKE_INSTALL_PREFIX=/home/vsadnik/ros2_ws/install/my_interfaces
+[0.469s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.470s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.470s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.470s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.470s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.471s] -- Configuring incomplete, errors occurred!
+[0.471s] [33mCMake Warning (dev) at CMakeLists.txt:16:
+[0.471s]   Syntax Warning in cmake code at column 24
+[0.472s] 
+[0.472s]   Argument not separated from preceding token by whitespace.
+[0.472s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.472s] [0m
+[0.472s] [31mCMake Error at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:95 (message):
+[0.472s]   rosidl_generate_interfaces() the passed file ',' doesn't exist relative to
+[0.472s]   the CMAKE_CURRENT_SOURCE_DIR '/home/vsadnik/ros2_ws/src/my_interfaces'
+[0.473s] Call Stack (most recent call first):
+[0.473s]   CMakeLists.txt:15 (rosidl_generate_interfaces)
+[0.473s] 
+[0.473s] [0m
+[0.607s] Invoked command in '/home/vsadnik/ros2_ws/build/my_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/vsadnik/ros2_ws/install/talker:/home/vsadnik/ros2_ws/install/my_turtle_controller:/home/vsadnik/ros2_ws/install/my_service_server:/home/vsadnik/ros2_ws/install/my_service_client:/home/vsadnik/ros2_ws/install/listener:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vsadnik/ros2_ws/src/my_interfaces -DCMAKE_INSTALL_PREFIX=/home/vsadnik/ros2_ws/install/my_interfaces

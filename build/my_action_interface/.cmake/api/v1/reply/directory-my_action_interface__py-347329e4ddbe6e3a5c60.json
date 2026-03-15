@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "my_action_interface__py",
+		"source" : "/home/vsadnik/ros2_ws/build/my_action_interface/my_action_interface__py"
+	}
+}

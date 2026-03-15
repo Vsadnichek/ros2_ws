@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "my_interfaces/action/SummCalculate_Feedback",
+      "fields": [
+        {
+          "name": "left_to_result",
+          "type": {
+            "type_id": 4,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "my_interfaces/action/SummCalculate_Feedback",
+      "hash_string": "RIHS01_b930af7b4dfeaece1699ecff6ef4e60dd7b4d9c256e299ae2368dea449086c45"
+    }
+  ]
+}
