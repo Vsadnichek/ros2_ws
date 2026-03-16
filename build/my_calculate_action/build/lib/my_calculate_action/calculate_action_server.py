@@ -6,8 +6,8 @@ import rclpy
 from rclpy.node import Node
 from rclpy.action import ActionServer, GoalResponse, CancelResponse
 
-# Импортируем наш Action из пакета my_action_interface
-from my_action_interface.action import SummCalculate
+# Импортируем наш Action из пакета my_interfaces
+from my_interfaces.action import SummCalculate
 
 class SummCalculateActionServer(Node):
     """
@@ -15,12 +15,13 @@ class SummCalculateActionServer(Node):
     Каждое сложение 'замедляем' на 0.1c, чтобы эмулировать долгий процесс.
     Публикуем feedback (сколько 'шагов' осталось).
     """
-    
+
     def __init__(self):
         super().__init__('summ_calculate_action_server')
 
         # Создаём Action-сервер
         self._action_server = ActionServer(
+            self,
             SummCalculate,
             'summ_calculate',  # имя действия в ROS
             execute_callback=self.execute_callback,

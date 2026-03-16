@@ -1,5 +1,7 @@
+/home/vsadnik/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action/calculate_action_client.py
 /home/vsadnik/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action/calculate_action_server.py
 /home/vsadnik/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action/__init__.py
+/home/vsadnik/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action/__pycache__/calculate_action_client.cpython-312.pyc
 /home/vsadnik/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action/__pycache__/calculate_action_server.cpython-312.pyc
 /home/vsadnik/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action/__pycache__/__init__.cpython-312.pyc
 /home/vsadnik/ros2_ws/install/my_calculate_action/share/ament_index/resource_index/packages/my_calculate_action
@@ -10,3 +12,6 @@
 /home/vsadnik/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action-0.0.0-py3.12.egg-info/zip-safe
 /home/vsadnik/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action-0.0.0-py3.12.egg-info/requires.txt
 /home/vsadnik/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action-0.0.0-py3.12.egg-info/dependency_links.txt
+/home/vsadnik/ros2_ws/install/my_calculate_action/lib/python3.12/site-packages/my_calculate_action-0.0.0-py3.12.egg-info/entry_points.txt
+/home/vsadnik/ros2_ws/install/my_calculate_action/lib/my_calculate_action/calculate_action_client
+/home/vsadnik/ros2_ws/install/my_calculate_action/lib/my_calculate_action/calculate_action_server
